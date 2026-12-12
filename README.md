@@ -82,7 +82,7 @@ To search it from the command line: `python3 starters/peek/main.py --find flood`
 | Starter | Source | Build from it |
 |---|---|---|
 | [**Next bus**](starters/via-next-bus) | VIA | Type a stop, get the next buses. The bones of a departure board, a bot, or the transit app you wish existed. |
-| [**Permits near you**](starters/permits-near-you) | City of San Antonio | Every building permit around a point since 2025, biggest first, with how long each took to issue. One SQL query to the City's API. |
+| [**Permits near you**](starters/permits-near-you) | City of San Antonio | Every building permit around a point since 2025 (or back to 2020 with `--since`), biggest first, with how long each took to issue. |
 | [**311 by district**](starters/311-by-district) | City of San Antonio | Half a million service calls, counted server-side in about two seconds. What each district calls about, and how often it closes late. |
 | [**How we compare**](starters/how-we-compare) | City of San Antonio | San Antonio's economy beside seven peer metros: GDP growth, target industries, who owns the businesses, what the colleges graduate. |
 | [**Busiest roads**](starters/busiest-roads) | Texas Department of Transportation | Traffic on every state road in any county, the stations that grew most since 2019, and TxDOT's active projects with their cost. For exploring: TxDOT's terms don't allow publishing what you make without its consent. |
