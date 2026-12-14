@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T13:02:36+00:00",
+  "checked_at": "2026-12-14T13:02:53+00:00",
   "ok": false,
   "publishers": [
     {
@@ -44,7 +44,7 @@
       "starter": "311-by-district",
       "args": [],
       "ok": true,
-      "seconds": 0.9,
+      "seconds": 1.2,
       "error": null,
       "publishers": [
         "City of San Antonio"
@@ -69,7 +69,7 @@
         "--owners"
       ],
       "ok": true,
-      "seconds": 0.2,
+      "seconds": 0.1,
       "error": null,
       "publishers": [
         "City of San Antonio"
@@ -79,7 +79,7 @@
       "starter": "acequias",
       "args": [],
       "ok": true,
-      "seconds": 0.8,
+      "seconds": 0.7,
       "error": null,
       "publishers": [
         "Bexar County"
@@ -91,7 +91,7 @@
         "--1897"
       ],
       "ok": true,
-      "seconds": 1.5,
+      "seconds": 0.9,
       "error": null,
       "publishers": [
         "Bexar County"
@@ -101,7 +101,7 @@
       "starter": "who-represents-me",
       "args": [],
       "ok": true,
-      "seconds": 6.5,
+      "seconds": 8.6,
       "error": null,
       "publishers": [
         "Bexar County",
@@ -116,7 +116,7 @@
         "3"
       ],
       "ok": true,
-      "seconds": 2.3,
+      "seconds": 2.7,
       "error": null,
       "publishers": [
         "VIA Metropolitan Transit"
@@ -129,7 +129,7 @@
         "29.3270,-98.4500"
       ],
       "ok": true,
-      "seconds": 16.5,
+      "seconds": 31.2,
       "error": null,
       "publishers": [
         "U.S. Geological Survey",
@@ -151,7 +151,7 @@
       "starter": "funded-projects",
       "args": [],
       "ok": true,
-      "seconds": 0.8,
+      "seconds": 0.6,
       "error": null,
       "publishers": [
         "Alamo Area MPO"
@@ -163,7 +163,7 @@
         "--flooding"
       ],
       "ok": true,
-      "seconds": 0.4,
+      "seconds": 0.3,
       "error": null,
       "publishers": [
         "Alamo Area MPO"
@@ -195,7 +195,7 @@
         "--building"
       ],
       "ok": true,
-      "seconds": 0.7,
+      "seconds": 0.5,
       "error": null,
       "publishers": [
         "Texas Department of Transportation"
@@ -208,7 +208,7 @@
         "flood"
       ],
       "ok": true,
-      "seconds": 0.2,
+      "seconds": 0.1,
       "error": null,
       "publishers": [
         "City of San Antonio",

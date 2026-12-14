@@ -1,6 +1,6 @@
 {
- "since": "2026-11-23",
- "until": "2026-12-07T13:02:03+00:00",
+ "since": "2026-11-30",
+ "until": "2026-12-14T13:02:04+00:00",
  "changes": [
   {
    "title": "Good Neighbor Engagement Events",
@@ -8,7 +8,7 @@
    "type": "Table",
    "kind": "Table",
    "url": "https://data.sanantonio.gov/dataset/good-neighbor-engagement-events",
-   "modified": "2026-12-07",
+   "modified": "2026-12-14",
    "summary": "This data set contains community input about top public safety of concerns in their neighborhood. The public has the opportunity to voice their concerns to the City of San Antonio via scheduled eve\u2026",
    "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
    "change": "updated"
@@ -19,7 +19,7 @@
    "type": "Table",
    "kind": "Table",
    "url": "https://data.sanantonio.gov/dataset/sapd-offenses",
-   "modified": "2026-12-07",
+   "modified": "2026-12-14",
    "summary": "Police offense reports data",
    "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
    "change": "updated"
@@ -30,7 +30,7 @@
    "type": "Table",
    "kind": "Table",
    "url": "https://data.sanantonio.gov/dataset/sapd-arrests",
-   "modified": "2026-12-07",
+   "modified": "2026-12-14",
    "summary": "Police arrest reports data",
    "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
    "change": "updated"
@@ -41,7 +41,7 @@
    "type": "Table",
    "kind": "Table",
    "url": "https://data.sanantonio.gov/dataset/daily-shelter-intake",
-   "modified": "2026-12-07",
+   "modified": "2026-12-14",
    "summary": "Performance Measures show the most recent data on critical metrics relevant to services and operations at the City of San Antonio. It shows the City's response to community challenges. This data he\u2026",
    "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
    "change": "updated"
@@ -52,7 +52,7 @@
    "type": "Table",
    "kind": "Table",
    "url": "https://data.sanantonio.gov/dataset/preliminary-plan-reviews",
-   "modified": "2026-12-06",
+   "modified": "2026-12-13",
    "summary": "Preliminary Development Plan Review (PDPR) and Preliminary Plan Review (PPR) meetings offer opportunities for the owner and/or owner\u2019s agent(s) to meet with Development Services staff to discuss fu\u2026",
    "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
    "change": "updated"
@@ -63,7 +63,7 @@
    "type": "Table",
    "kind": "Table",
    "url": "https://data.sanantonio.gov/dataset/building-permits",
-   "modified": "2026-12-06",
+   "modified": "2026-12-13",
    "summary": "The City requires permits for commercial and residential development, such as new single-family homes, commercial construction, remodels, additions and related activity like trade (mechanical, elec\u2026",
    "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
    "change": "updated"
@@ -74,8 +74,415 @@
    "type": "Table",
    "kind": "Table",
    "url": "https://data.sanantonio.gov/dataset/service-calls",
-   "modified": "2026-12-06",
+   "modified": "2026-12-13",
    "summary": "311 Customer Service connects citizens with specially-trained customer service representatives ready to assist and facilitate City services including animals, potholes, solid waste collection, prop\u2026",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "5MileWQB view",
+   "publisher": "Edwards Aquifer Authority",
+   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/5MileWQB_view/FeatureServer",
+   "type": "Feature Service",
+   "modified": "2026-12-10",
+   "summary": "5-Mile Water Quality Boundary Upgradient of the Edwards Aquifer Authority public view",
+   "credit": "Data: Edwards Aquifer Authority",
+   "kind": "Map layer",
+   "change": "new"
+  },
+  {
+   "title": "TCEQ_AU_2026",
+   "publisher": "San Antonio River Authority",
+   "url": "https://services2.arcgis.com/Eb8y2VjBgkqbQJwk/arcgis/rest/services/TCEQ_AU_2026/FeatureServer",
+   "type": "Feature Service",
+   "modified": "2026-12-09",
+   "summary": "TCEQ 2026 Integrated Report impairments and concerns per Use in the San Antonio River Basin. Intended for use at the San Antonio River Authority and within the River Authority\u2019s Water Quality Viewer \u2026",
+   "credit": "This uses River Authority's data but is not endorsed or verified by River Authority. (Add the date you retrieved it.)",
+   "kind": "Map layer",
+   "change": "new"
+  },
+  {
+   "title": "MTP_TIP REVIEW",
+   "publisher": "Alamo Area MPO",
+   "url": "https://services1.arcgis.com/ZmHtsY5M3DRYt09u/arcgis/rest/services/MTP_TIP_REVIEW/FeatureServer",
+   "type": "Feature Service",
+   "modified": "2026-12-09",
+   "summary": null,
+   "credit": "Data: Alamo Area Metropolitan Planning Organization",
+   "kind": "Map layer",
+   "change": "new"
+  },
+  {
+   "title": "Serious Injury & Fatal Crashes between 2021-Q3, 2026",
+   "publisher": "Alamo Area MPO",
+   "url": "https://services1.arcgis.com/ZmHtsY5M3DRYt09u/arcgis/rest/services/Serious_Injury_Fatal_Crashes_between_2021_Q3__2026_WFL1/FeatureServer",
+   "type": "Feature Service",
+   "modified": "2026-12-09",
+   "summary": "This dataset includes Severe Injury and Fatal crash types in the AAMPO region from 2021 through the 3rd quarter of 2026.",
+   "credit": "Data: Alamo Area Metropolitan Planning Organization",
+   "kind": "Map layer",
+   "change": "new"
+  },
+  {
+   "title": "SM_Tributary_Dissolve",
+   "publisher": "Edwards Aquifer Authority",
+   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/SM_Tributary_Dissolve/FeatureServer",
+   "type": "Feature Service",
+   "modified": "2026-12-09",
+   "summary": null,
+   "credit": "Data: Edwards Aquifer Authority",
+   "kind": "Map layer",
+   "change": "new"
+  },
+  {
+   "title": "COSA GIS COVID HUB",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/cosa-gis-covid-hub",
+   "modified": "2026-12-09",
+   "summary": "DO NOT DELETE OR MODIFY THIS ITEM. This item is managed by the ArcGIS Hub application. To make changes to this site, please visit https://hub.arcgis.com/admin/",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "CoVID-19 Vaccination Data",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/covid-19-vaccination-data",
+   "modified": "2026-12-09",
+   "summary": "DO NOT DELETE OR MODIFY THIS ITEM. This item is managed by the ArcGIS Hub application. To make changes to this page, please visit https://CoSAGIS.hub.arcgis.com:/overview/edit.",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "CoVID-19 Surveillance Data",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/covid-19-surveillance-data",
+   "modified": "2026-12-09",
+   "summary": "DO NOT DELETE OR MODIFY THIS ITEM. This item is managed by the ArcGIS Hub application. To make changes to this page, please visit https://CoSAGIS.hub.arcgis.com:/overview/edit.",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "Vaccinations Weekly Totals - Public Share",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/vaccinations-weekly-totals-public-share",
+   "modified": "2026-12-09",
+   "summary": "<span style='font-family:&quot;Segoe UI&quot;, system-ui, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, sans-serif; font-size:14px;'>This table contains the number of individuals vacci\u2026",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "Vaccinations County Stats - Public Share",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/vaccinations-county-stats-public-share",
+   "modified": "2026-12-09",
+   "summary": "<span style='font-family:&quot;Segoe UI&quot;, system-ui, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, sans-serif; font-size:14px;'>This table contains the data of individuals that ha\u2026",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "COVID-19 Vaccinations by ZipCode",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/covid-19-vaccinations-by-zipcode",
+   "modified": "2026-12-09",
+   "summary": "<div style='font-size:medium; font-variant-numeric:normal; font-variant-east-asian:normal;'>This data set provides Bexar County CoVID-19 resident Vaccination information, as well as confirmed posit\u2026",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "COVID-19 Weekly Surveillance Data Public",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/covid-19-weekly-surveillance-data-public",
+   "modified": "2026-12-09",
+   "summary": "<b>**TO DOWNLOAD THE DATASET, CLICK ON THE &quot;Download&quot; BUTTON**</b><div style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;\u2026",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "Vaccinations County Stats - Public",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/vaccinations-county-stats-public",
+   "modified": "2026-12-09",
+   "summary": "<span style='font-family:&quot;Segoe UI&quot;, system-ui, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, sans-serif; font-size:14px;'>This table contains the data of individuals that ha\u2026",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "Bexar County COVID-19 Data by Zip Code",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/bexar-county-covid-19-data-by-zip-code",
+   "modified": "2026-12-09",
+   "summary": "<div><b>**TO DOWNLOAD THE DATASET, CLICK ON THE &quot;Download&quot; BUTTON**</b></div><div><br /></div><div>This data set provides positive CoVID-19 cases by zip code, as they appear of the City o\u2026",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "CoVID19 Deaths by Zip Code",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/covid19-deaths-by-zip-code",
+   "modified": "2026-12-09",
+   "summary": "<div style='font-size:medium; font-variant-numeric:normal; font-variant-east-asian:normal;'>This data set provides categories of confirmed positive CoVID-19 cases by zip code, as they appear of the\u2026",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "COVID-19 Weekly Lab Testing Public",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/covid-19-weekly-lab-testing-public",
+   "modified": "2026-12-09",
+   "summary": "<b>**TO DOWNLOAD THE DATASET, CLICK ON THE &quot;Download&quot; BUTTON**</b><div><br /></div><div>Weekly COVID-19 lab testing of San Antonio residents. Provided by San Antonio Metropolitan Health D\u2026",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "CoVID19_Deaths_ byZipCode_LessThan5",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/covid19_deaths_-byzipcode_lessthan5",
+   "modified": "2026-12-09",
+   "summary": "{{description}}",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "COVID-19 Weekly Data Public",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/covid-19-weekly-data-public",
+   "modified": "2026-12-09",
+   "summary": "<b>**TO DOWNLOAD THE DATASET, CLICK ON THE &quot;Download&quot; BUTTON**</b><div><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, \u2026",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "COVID-19 Daily Surveillance Data Public",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/covid-19-daily-surveillance-data-public",
+   "modified": "2026-12-09",
+   "summary": "<div style='font-variant-numeric:normal; font-variant-east-asian:normal;'><div style='box-sizing:border-box; font-family:&quot;Segoe UI&quot;, system-ui, &quot;Apple Color Emoji&quot;, &quot;Segoe \u2026",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "Event Dates Public",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/event-dates-public",
+   "modified": "2026-12-09",
+   "summary": "<div style='font-variant-numeric: normal; font-variant-east-asian: normal;'><b>**TO DOWNLOAD THE DATASET, CLICK ON THE &quot;Download&quot; BUTTON**</b></div><div style='font-variant-numeric: norma\u2026",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "Vaccinations_CountyStats_public",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/vaccinations_countystats_public",
+   "modified": "2026-12-09",
+   "summary": "{{description}}",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "Event Dates",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/event-dates",
+   "modified": "2026-12-09",
+   "summary": "<div style='color:rgb(76, 76, 76); font-family:&amp; font-size:15px; font-style:normal; font-variant:normal; font-weight:400; letter-spacing:normal; text-align:left; text-decoration:none; text-inde\u2026",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "Age Groups Tracker",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/age-groups-tracker",
+   "modified": "2026-12-09",
+   "summary": "<font style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><b>**TO DOWNLOAD THE DAT\u2026",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "Race Ethnicity Tracker",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/race-ethnicity-tracker",
+   "modified": "2026-12-09",
+   "summary": "<font style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><b>**TO DOWNLOAD THE DAT\u2026",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "COVID-19 Indicators",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/covid-19-indicators",
+   "modified": "2026-12-09",
+   "summary": "{{description}}",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "Comal Springs Color Infrared February 2026",
+   "publisher": "Edwards Aquifer Authority",
+   "url": "https://tiles.arcgis.com/tiles/p0kPTvyvhLmiT5Ha/arcgis/rest/services/Comal_Springs_Color_Infrared_February_2026/MapServer",
+   "type": "Map Service",
+   "modified": "2026-12-08",
+   "summary": "High resolution (5 cm) color infrared (CIR) aerial imagery of the Comal Springs system capture with a drone on February 6, 2026, by EAA staff, Brent Doty, for the Edwards Aquifer Habitat Conservation\u2026",
+   "credit": "Data: Edwards Aquifer Authority",
+   "kind": "Map layer",
+   "change": "new"
+  },
+  {
+   "title": "Comal Springs System Fixed Station Photo Sites",
+   "publisher": "Edwards Aquifer Authority",
+   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/Comal_Springs_System_Fixed_Station_Photo_Sites/FeatureServer",
+   "type": "Feature Service",
+   "modified": "2026-12-08",
+   "summary": null,
+   "credit": "Data: Edwards Aquifer Authority",
+   "kind": "Map layer",
+   "change": "new"
+  },
+  {
+   "title": "Comal Springs System True Color Orthoimagery February 2026",
+   "publisher": "Edwards Aquifer Authority",
+   "url": "https://tiles.arcgis.com/tiles/p0kPTvyvhLmiT5Ha/arcgis/rest/services/Comal_Springs_System_True_Color_Orthoimagery_February_2026/MapServer",
+   "type": "Map Service",
+   "modified": "2026-12-08",
+   "summary": "High resolution (3 cm) aerial imagery of the Comal Springs system, captured with a drone on February 6, 2026, by EAA staff, Brent Doty, for the Edwards Aquifer Habitat Conservation Plan (EAHCP). Imag\u2026",
+   "credit": "Data: Edwards Aquifer Authority",
+   "kind": "Map layer",
+   "change": "new"
+  },
+  {
+   "title": "Comal Springs System Bryophytes 2023",
+   "publisher": "Edwards Aquifer Authority",
+   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/CMR_FS_Bryo_202302/FeatureServer",
+   "type": "Feature Service",
+   "modified": "2026-12-08",
+   "summary": "Comal Springs system bryophytes mapped in February 2023 by BIO-WEST, Inc., contracted by the Edwards Aquifer Habitat Conservation Plan (EAHCP) at the Edwards Aquifer Authority (EAA). The Comal River,\u2026",
+   "credit": "Data: Edwards Aquifer Authority",
+   "kind": "Map layer",
+   "change": "new"
+  },
+  {
+   "title": "Comal Springs Full System 2013",
+   "publisher": "Edwards Aquifer Authority",
+   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/CMR_2013_FullSystem/FeatureServer",
+   "type": "Feature Service",
+   "modified": "2026-12-08",
+   "summary": "Comal Springs system was mapped in 2013 by BIO-WEST, Inc., contracted by the Edwards Aquifer Habitat Conservation Plan (EAHCP) at the Edwards Aquifer Authority (EAA). The Comal River, located in New \u2026",
+   "credit": "Data: Edwards Aquifer Authority",
+   "kind": "Map layer",
+   "change": "new"
+  },
+  {
+   "title": "Comal Springs System Bryophytes 2013",
+   "publisher": "Edwards Aquifer Authority",
+   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/CMR_FS_Bryo_201304/FeatureServer",
+   "type": "Feature Service",
+   "modified": "2026-12-08",
+   "summary": "Comal Springs system bryophytes mapped in April 2013 by BIO-WEST, Inc., contracted by the Edwards Aquifer Habitat Conservation Plan (EAHCP) at the Edwards Aquifer Authority (EAA). The Comal River, lo\u2026",
+   "credit": "Data: Edwards Aquifer Authority",
+   "kind": "Map layer",
+   "change": "new"
+  },
+  {
+   "title": "Comal River Full System Algae 2023",
+   "publisher": "Edwards Aquifer Authority",
+   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/CMR_FS_Algae_202302/FeatureServer",
+   "type": "Feature Service",
+   "modified": "2026-12-07",
+   "summary": "Comal River algae was mapped February 2023 by BIO-WEST, Inc., contracted by the Edwards Aquifer Habitat Conservation Plan (EAHCP) at the Edwards Aquifer Authority (EAA). The Comal River, located in N\u2026",
+   "credit": "Data: Edwards Aquifer Authority",
+   "kind": "Map layer",
+   "change": "updated"
+  },
+  {
+   "title": "CMR_Veg_Info_URL",
+   "publisher": "Edwards Aquifer Authority",
+   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/CMR_Veg_Info_URL/FeatureServer",
+   "type": "Feature Service",
+   "modified": "2026-12-07",
+   "summary": "Comal River Vegetation Types and Photo URL",
+   "credit": "Data: Edwards Aquifer Authority",
+   "kind": "Map layer",
+   "change": "updated"
+  },
+  {
+   "title": "Fire Department Arson Investigations",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/fire-department-arson-investigations",
+   "modified": "2026-12-07",
+   "summary": "Fire arson report data",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "Fire Department Inspections",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/fire-department-inspections",
+   "modified": "2026-12-07",
+   "summary": "Fire inspection report data",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "Fire Department Calls for Service",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/fire-department-calls-for-service",
+   "modified": "2026-12-07",
+   "summary": "Fire calls for service within SAFD jurisdiction",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "change": "updated"
+  },
+  {
+   "title": "SAPD Calls for Service",
+   "publisher": "City of San Antonio",
+   "type": "Table",
+   "kind": "Table",
+   "url": "https://data.sanantonio.gov/dataset/sapd-calls-for-service",
+   "modified": "2026-12-07",
+   "summary": "Police calls for service within SAPD jurisdiction",
    "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
    "change": "updated"
   },
@@ -88,7 +495,7 @@
    "summary": "Inactive Environmental Data Collection Sites",
    "credit": "Data: Edwards Aquifer Authority",
    "kind": "Map layer",
-   "change": "new"
+   "change": "updated"
   },
   {
    "title": "Active Environmental Data Collection Sites",
@@ -99,62 +506,7 @@
    "summary": "Active Environmental Data Collection Sites",
    "credit": "Data: Edwards Aquifer Authority",
    "kind": "Map layer",
-   "change": "new"
-  },
-  {
-   "title": "CMR_Veg_Info_URL",
-   "publisher": "Edwards Aquifer Authority",
-   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/CMR_Veg_Info_URL/FeatureServer",
-   "type": "Feature Service",
-   "modified": "2026-12-04",
-   "summary": "Comal River Vegetation Types and Photo URL",
-   "credit": "Data: Edwards Aquifer Authority",
-   "kind": "Map layer",
-   "change": "new"
-  },
-  {
-   "title": "Comal River Full System Vegetation 2018",
-   "publisher": "Edwards Aquifer Authority",
-   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/CMR_2018_FullSystem/FeatureServer",
-   "type": "Feature Service",
-   "modified": "2026-12-04",
-   "summary": "Full system mapping of the aquatic vegetation on the Comal River, Comal County.",
-   "credit": "Data: Edwards Aquifer Authority",
-   "kind": "Map layer",
-   "change": "new"
-  },
-  {
-   "title": "Comal River Full System Vegetation 2023",
-   "publisher": "Edwards Aquifer Authority",
-   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/CMR_2023_FullSystem1/FeatureServer",
-   "type": "Feature Service",
-   "modified": "2026-12-04",
-   "summary": "Comal River submerged and emergent aquatic vegetation mapped February 2023 by BIO-WEST, Inc., contracted by the Edwards Aquifer Habitat Conservation Plan (EAHCP) at the Edwards Aquifer Authority (EAA\u2026",
-   "credit": "Data: Edwards Aquifer Authority",
-   "kind": "Map layer",
-   "change": "new"
-  },
-  {
-   "title": "Comal River Full System Algae 2018",
-   "publisher": "Edwards Aquifer Authority",
-   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/CMR_2018_02_ENT_algae/FeatureServer",
-   "type": "Feature Service",
-   "modified": "2026-12-04",
-   "summary": "From February to April 2018 BIO-WEST mapped the aquatic vegetation of the Comal River. This effort was conducted as a benchmark to asses the success of aquatic vegetation habitat restoration since 20\u2026",
-   "credit": "Data: Edwards Aquifer Authority",
-   "kind": "Map layer",
-   "change": "new"
-  },
-  {
-   "title": "Comal River Full System Algae 2023",
-   "publisher": "Edwards Aquifer Authority",
-   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/CMR_FS_Algae_202302/FeatureServer",
-   "type": "Feature Service",
-   "modified": "2026-12-04",
-   "summary": "Comal River algae was mapped February 2023 by BIO-WEST, Inc., contracted by the Edwards Aquifer Habitat Conservation Plan (EAHCP) at the Edwards Aquifer Authority (EAA). The Comal River, located in N\u2026",
-   "credit": "Data: Edwards Aquifer Authority",
-   "kind": "Map layer",
-   "change": "new"
+   "change": "updated"
   },
   {
    "title": "Environmental Data Collection Sites",
@@ -168,15 +520,37 @@
    "change": "updated"
   },
   {
-   "title": "Opportunity Home Developments (Public View)",
-   "publisher": "Opportunity Home San Antonio",
-   "url": "https://services2.arcgis.com/nH68joXCaOE0Iiws/arcgis/rest/services/Opportunity_Home_Developments_(Public_View)/FeatureServer",
+   "title": "Comal River Full System Vegetation 2018",
+   "publisher": "Edwards Aquifer Authority",
+   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/CMR_2018_FullSystem/FeatureServer",
    "type": "Feature Service",
-   "modified": "2026-12-03",
-   "summary": null,
-   "credit": "Data: Opportunity Home San Antonio",
+   "modified": "2026-12-04",
+   "summary": "Full system mapping of the aquatic vegetation on the Comal River, Comal County.",
+   "credit": "Data: Edwards Aquifer Authority",
    "kind": "Map layer",
-   "change": "new"
+   "change": "updated"
+  },
+  {
+   "title": "Comal River Full System Vegetation 2023",
+   "publisher": "Edwards Aquifer Authority",
+   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/CMR_2023_FullSystem1/FeatureServer",
+   "type": "Feature Service",
+   "modified": "2026-12-04",
+   "summary": "Comal River submerged and emergent aquatic vegetation mapped February 2023 by BIO-WEST, Inc., contracted by the Edwards Aquifer Habitat Conservation Plan (EAHCP) at the Edwards Aquifer Authority (EAA\u2026",
+   "credit": "Data: Edwards Aquifer Authority",
+   "kind": "Map layer",
+   "change": "updated"
+  },
+  {
+   "title": "Comal River Full System Algae 2018",
+   "publisher": "Edwards Aquifer Authority",
+   "url": "https://services2.arcgis.com/p0kPTvyvhLmiT5Ha/arcgis/rest/services/CMR_2018_02_ENT_algae/FeatureServer",
+   "type": "Feature Service",
+   "modified": "2026-12-04",
+   "summary": "From February to April 2018 BIO-WEST mapped the aquatic vegetation of the Comal River. This effort was conducted as a benchmark to asses the success of aquatic vegetation habitat restoration since 20\u2026",
+   "credit": "Data: Edwards Aquifer Authority",
+   "kind": "Map layer",
+   "change": "updated"
   },
   {
    "title": "TDM_Map_gdb",
@@ -190,6 +564,28 @@
    "change": "updated"
   },
   {
+   "title": "Opportunity Home Developments (Public View)",
+   "publisher": "Opportunity Home San Antonio",
+   "url": "https://services2.arcgis.com/nH68joXCaOE0Iiws/arcgis/rest/services/Opportunity_Home_Developments_(Public_View)/FeatureServer",
+   "type": "Feature Service",
+   "modified": "2026-12-03",
+   "summary": null,
+   "credit": "Data: Opportunity Home San Antonio",
+   "kind": "Map layer",
+   "change": "updated"
+  },
+  {
+   "title": "vSAPD Cite & Release",
+   "publisher": "City of San Antonio",
+   "url": "https://services.arcgis.com/g1fRTDLeMgspWrYp/arcgis/rest/services/vCite_Release/FeatureServer",
+   "type": "Feature Service",
+   "modified": "2026-12-02",
+   "summary": "A feature layer view for the SAPD Class A/B Misdemeanor Cite & Release Program.",
+   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
+   "kind": "Map layer",
+   "change": "updated"
+  },
+  {
    "title": "Reported_ICE_Activity_by_Category",
    "publisher": "City of San Antonio",
    "url": "https://services.arcgis.com/g1fRTDLeMgspWrYp/arcgis/rest/services/Reported_ICE_Activity_by_Category/FeatureServer",
@@ -198,7 +594,7 @@
    "summary": "This dataset contains ZIP Codes and provides total counts for the various types of SAPD data related to Immigration and Customs Enforcement (ICE) activity per geography.",
    "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
    "kind": "Map layer",
-   "change": "new"
+   "change": "updated"
   },
   {
    "title": "ICE-Immigration Related Police Reports",
@@ -209,7 +605,7 @@
    "summary": "This dataset contains the various types of SAPD data related to Immigration and Customs Enforcement (ICE) activity. This data shows how often ICE asks SAPD for assistance with immigration enforcement\u2026",
    "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
    "kind": "Map layer",
-   "change": "new"
+   "change": "updated"
   },
   {
    "title": "Total_Arrests_Detainers_Monthly",
@@ -220,7 +616,7 @@
    "summary": "This dataset contains monthly totals of arrests made by the San Antonio Police Department (SAPD) and the total number of immigration detainers.",
    "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
    "kind": "Map layer",
-   "change": "new"
+   "change": "updated"
   },
   {
    "title": "EAA Regulated Facilities",
@@ -230,17 +626,6 @@
    "modified": "2026-12-02",
    "summary": "EAA Regulated Facilities (public view)",
    "credit": "Data: Edwards Aquifer Authority",
-   "kind": "Map layer",
-   "change": "new"
-  },
-  {
-   "title": "vSAPD Cite & Release",
-   "publisher": "City of San Antonio",
-   "url": "https://services.arcgis.com/g1fRTDLeMgspWrYp/arcgis/rest/services/vCite_Release/FeatureServer",
-   "type": "Feature Service",
-   "modified": "2026-12-02",
-   "summary": "A feature layer view for the SAPD Class A/B Misdemeanor Cite & Release Program.",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
    "kind": "Map layer",
    "change": "updated"
   },
@@ -256,226 +641,6 @@
    "change": "updated"
   },
   {
-   "title": "COSA GIS COVID HUB",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/cosa-gis-covid-hub",
-   "modified": "2026-12-02",
-   "summary": "DO NOT DELETE OR MODIFY THIS ITEM. This item is managed by the ArcGIS Hub application. To make changes to this site, please visit https://hub.arcgis.com/admin/",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "CoVID-19 Vaccination Data",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/covid-19-vaccination-data",
-   "modified": "2026-12-02",
-   "summary": "DO NOT DELETE OR MODIFY THIS ITEM. This item is managed by the ArcGIS Hub application. To make changes to this page, please visit https://CoSAGIS.hub.arcgis.com:/overview/edit.",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "CoVID-19 Surveillance Data",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/covid-19-surveillance-data",
-   "modified": "2026-12-02",
-   "summary": "DO NOT DELETE OR MODIFY THIS ITEM. This item is managed by the ArcGIS Hub application. To make changes to this page, please visit https://CoSAGIS.hub.arcgis.com:/overview/edit.",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "Vaccinations Weekly Totals - Public Share",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/vaccinations-weekly-totals-public-share",
-   "modified": "2026-12-02",
-   "summary": "<span style='font-family:&quot;Segoe UI&quot;, system-ui, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, sans-serif; font-size:14px;'>This table contains the number of individuals vacci\u2026",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "Vaccinations County Stats - Public Share",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/vaccinations-county-stats-public-share",
-   "modified": "2026-12-02",
-   "summary": "<span style='font-family:&quot;Segoe UI&quot;, system-ui, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, sans-serif; font-size:14px;'>This table contains the data of individuals that ha\u2026",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "COVID-19 Vaccinations by ZipCode",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/covid-19-vaccinations-by-zipcode",
-   "modified": "2026-12-02",
-   "summary": "<div style='font-size:medium; font-variant-numeric:normal; font-variant-east-asian:normal;'>This data set provides Bexar County CoVID-19 resident Vaccination information, as well as confirmed posit\u2026",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "COVID-19 Weekly Surveillance Data Public",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/covid-19-weekly-surveillance-data-public",
-   "modified": "2026-12-02",
-   "summary": "<b>**TO DOWNLOAD THE DATASET, CLICK ON THE &quot;Download&quot; BUTTON**</b><div style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;\u2026",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "Vaccinations County Stats - Public",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/vaccinations-county-stats-public",
-   "modified": "2026-12-02",
-   "summary": "<span style='font-family:&quot;Segoe UI&quot;, system-ui, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, sans-serif; font-size:14px;'>This table contains the data of individuals that ha\u2026",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "Bexar County COVID-19 Data by Zip Code",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/bexar-county-covid-19-data-by-zip-code",
-   "modified": "2026-12-02",
-   "summary": "<div><b>**TO DOWNLOAD THE DATASET, CLICK ON THE &quot;Download&quot; BUTTON**</b></div><div><br /></div><div>This data set provides positive CoVID-19 cases by zip code, as they appear of the City o\u2026",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "CoVID19 Deaths by Zip Code",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/covid19-deaths-by-zip-code",
-   "modified": "2026-12-02",
-   "summary": "<div style='font-size:medium; font-variant-numeric:normal; font-variant-east-asian:normal;'>This data set provides categories of confirmed positive CoVID-19 cases by zip code, as they appear of the\u2026",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "COVID-19 Weekly Lab Testing Public",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/covid-19-weekly-lab-testing-public",
-   "modified": "2026-12-02",
-   "summary": "<b>**TO DOWNLOAD THE DATASET, CLICK ON THE &quot;Download&quot; BUTTON**</b><div><br /></div><div>Weekly COVID-19 lab testing of San Antonio residents. Provided by San Antonio Metropolitan Health D\u2026",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "CoVID19_Deaths_ byZipCode_LessThan5",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/covid19_deaths_-byzipcode_lessthan5",
-   "modified": "2026-12-02",
-   "summary": "{{description}}",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "COVID-19 Weekly Data Public",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/covid-19-weekly-data-public",
-   "modified": "2026-12-02",
-   "summary": "<b>**TO DOWNLOAD THE DATASET, CLICK ON THE &quot;Download&quot; BUTTON**</b><div><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, \u2026",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "COVID-19 Daily Surveillance Data Public",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/covid-19-daily-surveillance-data-public",
-   "modified": "2026-12-02",
-   "summary": "<div style='font-variant-numeric:normal; font-variant-east-asian:normal;'><div style='box-sizing:border-box; font-family:&quot;Segoe UI&quot;, system-ui, &quot;Apple Color Emoji&quot;, &quot;Segoe \u2026",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "Event Dates Public",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/event-dates-public",
-   "modified": "2026-12-02",
-   "summary": "<div style='font-variant-numeric: normal; font-variant-east-asian: normal;'><b>**TO DOWNLOAD THE DATASET, CLICK ON THE &quot;Download&quot; BUTTON**</b></div><div style='font-variant-numeric: norma\u2026",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "Vaccinations_CountyStats_public",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/vaccinations_countystats_public",
-   "modified": "2026-12-02",
-   "summary": "{{description}}",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "Event Dates",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/event-dates",
-   "modified": "2026-12-02",
-   "summary": "<div style='color:rgb(76, 76, 76); font-family:&amp; font-size:15px; font-style:normal; font-variant:normal; font-weight:400; letter-spacing:normal; text-align:left; text-decoration:none; text-inde\u2026",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "Age Groups Tracker",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/age-groups-tracker",
-   "modified": "2026-12-02",
-   "summary": "<font style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><b>**TO DOWNLOAD THE DAT\u2026",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "Race Ethnicity Tracker",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/race-ethnicity-tracker",
-   "modified": "2026-12-02",
-   "summary": "<font style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><b>**TO DOWNLOAD THE DAT\u2026",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
-   "title": "COVID-19 Indicators",
-   "publisher": "City of San Antonio",
-   "type": "Table",
-   "kind": "Table",
-   "url": "https://data.sanantonio.gov/dataset/covid-19-indicators",
-   "modified": "2026-12-02",
-   "summary": "{{description}}",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "change": "updated"
-  },
-  {
    "title": "Transportation Title VI Boundary",
    "publisher": "Alamo Area MPO",
    "url": "https://services1.arcgis.com/ZmHtsY5M3DRYt09u/arcgis/rest/services/Transportation_Title_VI_Boundary/FeatureServer",
@@ -484,7 +649,7 @@
    "summary": null,
    "credit": "Data: Alamo Area Metropolitan Planning Organization",
    "kind": "Map layer",
-   "change": "new"
+   "change": "updated"
   },
   {
    "title": "Functional Classification",
@@ -494,39 +659,6 @@
    "modified": "2026-11-30",
    "summary": null,
    "credit": "Data: Alamo Area Metropolitan Planning Organization",
-   "kind": "Map layer",
-   "change": "new"
-  },
-  {
-   "title": "VB Project Boundaries Filtered",
-   "publisher": "City of San Antonio",
-   "url": "https://services.arcgis.com/g1fRTDLeMgspWrYp/arcgis/rest/services/VB_Project_Boundaries_Filtered/FeatureServer",
-   "type": "Feature Service",
-   "modified": "2026-11-25",
-   "summary": null,
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "kind": "Map layer",
-   "change": "updated"
-  },
-  {
-   "title": "VBProjectBoundaries",
-   "publisher": "City of San Antonio",
-   "url": "https://services.arcgis.com/g1fRTDLeMgspWrYp/arcgis/rest/services/VBProjectBoundaries/FeatureServer",
-   "type": "Feature Service",
-   "modified": "2026-11-25",
-   "summary": "Project Qualifying Areas Filtered",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
-   "kind": "Map layer",
-   "change": "updated"
-  },
-  {
-   "title": "VBProjectBoundariesBuffer",
-   "publisher": "City of San Antonio",
-   "url": "https://services.arcgis.com/g1fRTDLeMgspWrYp/arcgis/rest/services/VBProjectBoundariesBuffer/FeatureServer",
-   "type": "Feature Service",
-   "modified": "2026-11-25",
-   "summary": "Project Qualifying Areas Buffer Filtered",
-   "credit": "Data: City of San Antonio Open Data, CC BY 4.0",
    "kind": "Map layer",
    "change": "updated"
   }
